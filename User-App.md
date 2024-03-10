@@ -10,5 +10,7 @@
 ### Book a table
 ![image](https://github.com/butbuiapp/restaurant-website/assets/66399817/0e97d2dd-c7ba-4493-873e-cc25ab5b3445)
 
-Make an order
+### Make an order
+* Using React Context to manage the number of chosen dishes.
+
 ![image](https://github.com/butbuiapp/restaurant-website/assets/66399817/4474456a-ae66-4f53-a087-be2c803e8f03)
